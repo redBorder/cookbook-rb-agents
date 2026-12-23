@@ -1,6 +1,14 @@
 cookbook-rb-agents CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [c39c335] Merge pull request #4 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [c39c335] Merge pull request #4 from redBorder/improvement/#27292_remove_consul
+    - [9eefc0f] Remove consul dependencies
+
 ## 0.0.9
 
   - manegron
