@@ -1,6 +1,13 @@
 cookbook-rb-agents CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [51f0d0d] Merge pull request #5 from redBorder/feature/sbom
+  - manegron
+    - [51f0d0d] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.0
 
   - Miguel Negrón
