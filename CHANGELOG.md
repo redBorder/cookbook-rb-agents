@@ -1,6 +1,13 @@
 cookbook-rb-agents CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [4be95a5] Merge pull request #10 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [2f91c7d] Update the pinned actions to their Node 24 versions
+
 ## 1.0.2
 
   - Miguel Negrón
