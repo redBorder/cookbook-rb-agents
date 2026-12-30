@@ -1,6 +1,13 @@
 cookbook-rb-agents CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [442a871] Merge pull request #11 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [0c6359a] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.3
 
   - Miguel Negrón
